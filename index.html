@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<!-- Gerold Dauksevic -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Name Surname">
+  <meta name="description" content="Personal resume and portfolio website">
+  <title>Gerold Dauksevic – Resume & Portfolio</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  >
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  </head>
+  <body>
+  <!-- Loader (shows until page load) -->
+  <div id="loader" role="status" aria-live="polite" aria-label="Loading content">
+    <div class="loader">
+      <div class="spinner" aria-hidden="true"></div>
+      <div class="dots" aria-hidden="true">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+      <span class="visually-hidden">Loading…</span>
+    </div>
+  </div>
+
+  <!-- navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Gerold Dauksevic</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#study-table">Study</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero-section -->
+  <header id="top">
+    <div class="container">
+      <div class="surface-card">
+        <div class="row align-items-center g-4">
+          <div class="col-md-4 text-center">
+            <!-- My photo -->
+            <img src="assets/img/profile/Gerold.jpg"
+              alt="My Photo"
+              class="img-fluid rounded-circle"
+              width="220"
+              height="220">
+
+          </div>
+          <div class="col-md-8">
+            <h1 class="mb-2">Gerold Dauksevic</h1>
+            <h2 class="h5 text-muted mb-3">Student &amp; Artificial Intelligence engineer</h2>
+            <p class="mb-3">
+              This is my personal resume and portfolio website created as a lab assignment.
+              Here you can find information about me, my education, experience, skills and
+              some of the projects I have worked on.
+            </p>
+            <a href="#portfolio" class="btn btn-primary me-2">View Portfolio</a>
+            <a href="#resume" class="btn-link-outline">View Resume →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" aria-hidden="true">
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Me</h2>
+        <p>A short introduction to who I am, what I study and what I am interested in.</p>
+      </div>
+      <div class="surface-card">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <p>
+              Hello, i am Gerold Dauksevic, student of Vilnius Tech, 2 year student. I soo interested in developing new products and projects with AI. 
+During my studies I work a lot with different programs and programming languages like C++, Python, Matlab, HTML and CSS, MY SQL,
+also during the python course for my course work I create the crypto currency exchange simuliator,
+but also during my studies I create some small projects, and that help me to understand new concepts in this field.
+            </p>
+            <p>
+           Outside the university I work on my own projects like "LookMate" that is the app which help people create the outfit for every day.
+But also, I learning new topic and things every day and trying to improve my knowledge ecvery day.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact</h2>
+        <p>Send me a message or rate this page using the form below.</p>
+      </div>
+      <div class="surface-card">
+        <form id="contactForm" class="contact-form needs-validation" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" name="name" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label for="surname" class="form-label">Surname</label>
+              <input type="text" id="surname" name="surname" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+              <label for="phone" class="form-label">Phone number</label>
+              <input type="tel" id="phone" name="phone" class="form-control">
+            </div>
+            <div class="col-12">
+              <label for="address" class="form-label">Address</label>
+              <input type="text" id="address" name="address" class="form-control">
+            </div>
+
+            <div class="col-md-4">
+              <label for="rating1" class="form-label"> style (1–10)</label>
+              <div class="d-flex align-items-center gap-2">
+                <input type="range" id="rating1" name="rating1" min="1" max="10" value="7" class="form-range rating-slider" data-output="rating1Value">
+                <span id="rating1Value" class="rating-value">7</span>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <label for="rating2" class="form-label"> Design (1–10)</label>
+              <div class="d-flex align-items-center gap-2">
+                <input type="range" id="rating2" name="rating2" min="1" max="10" value="7" class="form-range rating-slider" data-output="rating2Value">
+                <span id="rating2Value" class="rating-value">7</span>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <label for="rating3" class="form-label">Game (1–10)</label>
+              <div class="d-flex align-items-center gap-2">
+                <input type="range" id="rating3" name="rating3" min="1" max="10" value="7" class="form-range rating-slider" data-output="rating3Value">
+                <span id="rating3Value" class="rating-value">7</span>
+              </div>
+            </div>
+
+            <div class="col-12 text-end">
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="mt-4" tabindex="-1">
+          <div id="contactResult" class="surface-card" tabindex="0" aria-live="polite"></div>
+          <div id="averageResult" class="mt-2" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMORY GAME -->
+  <section id="memory-game">
+    <div class="container">
+      <div class="section-title">
+        <h2>Memory Game</h2>
+        <p>Flip two cards to find pairs. Choose difficulty and try to win.</p>
+      </div>
+      <div class="surface-card memory-game">
+        <div class="row gy-4">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+              <label for="memoryDifficulty" class="mb-0">Difficulty</label>
+              <select id="memoryDifficulty" class="form-select form-select-sm w-auto">
+                <option value="easy">Easy (4×3)</option>
+                <option value="hard">Hard (6×4)</option>
+              </select>
+              <button id="startGameBtn" class="btn btn-primary btn-sm">Start</button>
+              <button id="restartGameBtn" class="btn-link-outline btn-sm" type="button">Restart</button>
+            </div>
+
+            <div id="gameBoard" class="memory-grid grid-easy" aria-live="polite" aria-label="Memory game board" role="application">
+              <!-- cards dynamically generated here -->
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="surface-card stats-panel">
+              <h3 class="h5">Game Stats</h3>
+              <p>Moves: <strong id="movesCount">0</strong></p>
+              <p>Matches: <strong id="matchesCount">0</strong></p>
+            </div>
+            <div id="winMessage" class="surface-card mt-4" style="display:none;">
+              <h4 class="h5">Congratulations!</h4>
+              <p id="finalScore"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONLINE FORUM -->
+  <section id="forum" aria-label="Online Forum" class="mt-4">
+    <div class="container">
+      <div class="section-title">
+        <h2>Online Forum</h2>
+        <p>Post messages, comment, and like. This small client-side forum demonstrates HTML / CSS / JS interactivity.</p>
+      </div>
+
+      <div class="surface-card forum-area">
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="forum-controls mb-3 d-flex gap-2 align-items-center">
+              <input id="forumSearch" type="search" class="form-control form-control-sm w-50" placeholder="Search posts by title or content" aria-label="Search posts">
+              <select id="forumSort" class="form-select form-select-sm w-auto">
+                <option value="newest">Newest</option>
+                <option value="oldest">Oldest</option>
+                <option value="most-liked">Most liked</option>
+              </select>
+              <button id="createPostBtn" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#createPostModal">Create Post</button>
+            </div>
+
+            <div id="postsList" class="posts-list">
+              <!-- posts injected here by JS -->
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="surface-card stats-panel">
+              <h3 class="h5">Forum Stats</h3>
+              <p>Total Posts: <strong id="forumTotalPosts">0</strong></p>
+              <p>Total Comments: <strong id="forumTotalComments">0</strong></p>
+              <hr>
+              <button id="clearForumBtn" class="btn-link-outline btn-sm">Clear Posts</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Create Post Modal (Bootstrap) -->
+  <div class="modal fade" id="createPostModal" tabindex="-1" aria-labelledby="createPostLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="createPostLabel">Create a New Post</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="createPostForm">
+            <div class="mb-2">
+              <label for="postAuthor" class="form-label">Author</label>
+              <input type="text" id="postAuthor" name="author" class="form-control" placeholder="Your name" required>
+            </div>
+            <div class="mb-2">
+              <label for="postTitle" class="form-label">Title</label>
+              <input type="text" id="postTitle" name="title" class="form-control" placeholder="Post title" required>
+            </div>
+            <div class="mb-2">
+              <label for="postContent" class="form-label">Content</label>
+              <textarea id="postContent" name="content" class="form-control" rows="5" placeholder="Write your message here" required></textarea>
+            </div>
+            <div class="d-flex justify-content-end gap-2">
+              <button type="button" class="btn btn-link-outline" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-primary">Create Post</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <div class="container">
+      <div class="section-title">
+        <h2>Resume</h2>
+        <p>My formal education, experience and projects that helped me to build my current skills.</p>
+      </div>
+
+      <div class="surface-card">
+        <div class="row">
+          <div class="col-md-6">
+            <h3 class="mb-3">Education</h3>
+
+            <div class="mb-4">
+              <h4 class="h5 mb-1">Student of "Artificial Intelligence Systems"</h4>
+              <h5 class="text-muted small mb-1">2024 – Present</h5>
+              <p class="mb-1"><em>Vilnius Tech, Vilnius</em></p>
+              <p class="mb-0">
+                Studying programming, Artificiall Intelligence Systems, Data Analysis, Machine Learning, LLM, Data Bases and Electrical Enginering.
+                Participating in group projects and practical assignments to apply theoretical knowledge.
+              </p>
+            </div>
+
+            <div class="mb-2">
+              <h4 class="h5 mb-1">Secondary School</h4>
+              <h5 class="text-muted small mb-1">2012 – 2024</h5>
+              <p class="mb-1"><em>Mykolo Balinskio Gimasium, Jasiunai</em></p>
+              <p class="mb-0">
+                I finished my school in 2024 with all passed exams and good grades.
+                I was active in school life, participated in various events and competitions.
+                Also I was member of school board, so I helped to organize different events for students, and helped to solve different problems.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <h3 class="mb-3">Experience & Projects</h3>
+
+            <div class="mb-4">
+              <h4 class="h5 mb-1">Personal  Projects</h4>
+              <h5 class="text-muted small mb-1">2025 – Present</h5>
+              <p class="mb-1"><em>Self-initiated</em></p>
+              <p class="mb-0">
+                Now currently I developing the app for IOS and Android systems "LookMate", that help people to create the outfit for every day.
+                I am working alone on this project, learning new skills and tools as needed.
+              </p>
+            </div>
+
+            <div class="mb-4">
+              <h4 class="h5 mb-1">Course Assignments</h4>
+              <h5 class="text-muted small mb-1">2024 – Present</h5>
+              <p class="mb-1"><em>University projects</em></p>
+              <p class="mb-0">
+                I complete various assignments and projects as part of my university coursework.
+                These projects help me to apply theoretical knowledge in practical scenarios. One of this projects was the Crypto Currency exchange simulator created using Python Object Oriented Pogramming principles.
+                Also during 3 semester i create the Data Base for the Bank system using My SQL.
+              </p>
+            </div>
+
+            <div class="mb-1">
+              <h4 class="h5 mb-1">Volunteer or Club Activity</h4>
+              <h5 class="text-muted small mb-1">2023 – 2024</h5>
+              <p class="mb-1"><em>Mykolo Balinskio School, Jasiunai</em></p>
+              <p class="mb-0">
+              I participate in school events and activities, helping to organize and manage various functions.
+              This experience helped me to develop teamwork, communication and organizational skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- SKILLS  -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-title">
+        <h2>Skills & Tools</h2>
+        <p>Key areas I am learning right now and the tools I use most frequently.</p>
+      </div>
+
+      <div class="surface-card">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h3 class="mb-2">Technical Focus</h3>
+            <ul class="list-check">
+              <li>Web development with HTML, CSS and basic JavaScript, Scripts writing with Matlab and Python.
+                <ul>
+                  <li>Building responsive layouts</li>
+                  <li>Styling with modern CSS features</li>
+                </ul>
+              </li>
+              <li>Version control using Git and GitHub</li>
+              <li>Scripting and automation for simple tasks</li>
+              <li>Understanding of basic algorithms and data structures</li>
+              <li>Database fundamentals with SQL</li>
+              <li>AI implementation in personal projects</li>
+            </ul>
+          </div>
+
+          <div class="col-md-6">
+            <h3 class="mb-2">Learning Roadmap</h3>
+            <ol class="list-counter">
+              <li>Strengthen fundamentals in HTML, CSS and responsive design.</li>
+              <li>Practice JavaScript and create more interactive projects.</li>
+              <li>Learn a modern front-end framework (for example, React or Vue).</li>
+              <li>Explore back-end basics and simple APIs.</li>
+              <li>Deepen understanding of databases and SQL.</li>
+              <li>Work on personal projects to apply new skills.</li>
+              <li>Learn more about AI and it implementation</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDY TABLE -->
+  <section id="study-table">
+    <div class="container">
+      <div class="section-title">
+        <h2>Study Overview</h2>
+        <p>Summary of several subjects and approximate time I plan to spend on each of them.</p>
+      </div>
+
+      <div class="surface-card">
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="text-left">Subject</th>
+                <th class="text-left">Focus Area</th>
+                <th class="text-right">Hours / Week</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="text-left">Web Development</td>
+                <td class="text-left">HTML, CSS, layouts, components</td>
+                <td class="text-right">6</td>
+              </tr>
+              <tr>
+                <td class="text-left">Programming</td>
+                <td class="text-left">Algorithms, scripting, logic</td>
+                <td class="text-right">5</td>
+              </tr>
+              <tr>
+                <td class="text-left">Databases</td>
+                <td class="text-left">SQL basics, data modeling</td>
+                <td class="text-right">3</td>
+              </tr>
+              <tr>
+                <td class="text-left">Self-Study</td>
+                <td class="text-left">Online courses, documentation</td>
+                <td class="text-right">4</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 mb-0">
+          This plan is flexible and may change depending on the semester workload, but it helps me
+          to keep a consistent pace in learning.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES, media youtube videos -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Services & Media</h2>
+        <p>Examples of how I could present my work and explain what I can help with.</p>
+      </div>
+
+      <div class="surface-card">
+        <div class="row g-5">
+          <!-- Local video -->
+          <div class="col-md-4">
+            <h3 class="h5 mb-3">Local Video</h3>
+            <p>
+              This local video file is stored in the <code>/assets/media/</code> folder and embedded
+              using the HTML <code>&lt;video&gt;</code> tag.
+            </p>
+            <video controls style="width:100%">
+              <source src="assets/media/demo-video.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <!-- YouTube iframe -->
+          <div class="col-md-4">
+            <h3 class="h5 mb-3">YouTube Video</h3>
+            <p>
+              This YouTube video is embedded using an <code>&lt;iframe&gt;</code> with the official
+              embed URL.
+            </p>
+            <div class="video-container">
+              <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Local audio -->
+          <div class="col-md-4">
+            <h3 class="h5 mb-3">Audio Sample</h3>
+            <p>
+              This audio recording is stored in the <code>/assets/media/</code> folder and played
+              with the HTML <code>&lt;audio&gt;</code> element.
+            </p>
+            <audio controls style="width: 100%;">
+              <source src="assets/media/sample-audio.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <small>
+        &copy; 2025 Name Surname. All rights reserved.
+        &nbsp;|&nbsp;
+        Built as a lab assignment. View source on
+        <a href="https://github.com/GeroldDauksevic/labworkscript" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>.
+      </small>
+    </div>
+  </footer>
+
+  <!-- button "Back to top" -->
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- JS for back-to-top -->
+  <script>
+    const backToTopBtn = document.querySelector('.back-to-top');
+
+    function toggleBackToTop() {
+      if (window.scrollY > 400) {
+        backToTopBtn.classList.add('show');
+      } else {
+        backToTopBtn.classList.remove('show');
+      }
+    }
+
+    window.addEventListener('scroll', toggleBackToTop);
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+  <!-- Loader hide script -->
+  <script>
+    window.addEventListener('load', () => {
+      // Mark the body as loaded so the loader fades out via CSS
+      document.body.setAttribute('data-loaded', 'true');
+      // Make main content available to assistive tech after load
+      const mainContent = document.getElementById('main-content');
+      if (mainContent) mainContent.removeAttribute('aria-hidden');
+      // Remove the loader element from DOM shortly after for better performance
+      setTimeout(() => {
+        const loader = document.getElementById('loader');
+        if (loader) loader.remove();
+      }, 400);
+    });
+  </script>
+
+  <!-- Custom JS (main template + project custom script) -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
+  <script src="assets/js/forum.js"></script>
+
+  <!-- Popup for form success (screen-reader accessible) -->
+  <div id="formSuccess" class="form-success" role="status" aria-hidden="true"></div>
+
+</body>
+</html>

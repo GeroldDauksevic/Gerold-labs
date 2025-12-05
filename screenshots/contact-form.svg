@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1024' height='568' viewBox='0 0 1024 568'>
+  <rect width='100%' height='100%' fill='#f5f6fa'/>
+  <rect x='40' y='40' width='944' height='488' rx='14' fill='#ffffff' stroke='#e6eefb' />
+  <text x='64' y='80' font-family='Arial' font-size='20' fill='#0f172a'>Contact Form (Desktop preview)</text>
+  <rect x='64' y='110' width='420' height='32' fill='#f8fafc' />
+  <text x='70' y='132' font-family='Arial' font-size='14' fill='#0f172a'>Name: John</text>
+  <rect x='64' y='155' width='420' height='32' fill='#f8fafc' />
+  <text x='70' y='178' font-family='Arial' font-size='14' fill='#0f172a'>Surname: Smith</text>
+  <rect x='64' y='200' width='420' height='32' fill='#f8fafc' />
+  <text x='70' y='222' font-family='Arial' font-size='14' fill='#0f172a'>Email: smith@mail.to</text>
+  <rect x='64' y='245' width='420' height='32' fill='#f8fafc' />
+  <text x='70' y='267' font-family='Arial' font-size='14' fill='#0f172a'>Phone: +3706 xxxxxxx</text>
+  <rect x='64' y='290' width='420' height='32' fill='#f8fafc' />
+  <text x='70' y='312' font-family='Arial' font-size='14' fill='#0f172a'>Address: ....</text>
+  <rect x='64' y='360' width='420' height='40' fill='#0f172a' rx='8'/> 
+  <text x='80' y='386' font-family='Arial' font-size='14' fill='#ffffff'>Send email</text>
+  <rect x='500' y='130' width='360' height='220' rx='8' fill='#f8fafc' stroke='#e6eefb' />
+  <text x='520' y='160' font-family='Arial' font-size='14' fill='#0f172a'>Contact Result:</text>
+  <text x='520' y='190' font-family='Arial' font-size='13' fill='#0f172a'>John Smith: 8.2</text>
+  <text x='520' y='210' font-family='Arial' font-size='13' fill='#10b981'>Average (green indicates >=7)</text>
+</svg>
